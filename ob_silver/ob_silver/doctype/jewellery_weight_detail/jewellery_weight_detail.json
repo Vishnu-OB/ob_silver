@@ -1,0 +1,92 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-23 21:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "component_type",
+   "label": "Component Type",
+   "fieldtype": "Select",
+   "options": "Metal\nStone\nOther",
+   "default": "Metal",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Data",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "gross_weight",
+   "label": "Gross Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "deduction_weight",
+   "label": "Deduction Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "in_list_view": 1,
+   "default": "0.0"
+  },
+  {
+   "fieldname": "net_weight",
+   "label": "Net Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "touch",
+   "label": "Touch / Purity",
+   "fieldtype": "Float",
+   "precision": "2",
+   "in_list_view": 1,
+   "default": "91.6"
+  },
+  {
+   "fieldname": "fine_weight",
+   "label": "Fine Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "rate",
+   "label": "Rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "amount",
+   "label": "Amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "read_only": 1
+  }
+ ],
+ "istable": 1,
+ "is_submittable": 0,
+ "links": [],
+ "modified": "2026-11-23 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Jewellery Weight Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 0,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

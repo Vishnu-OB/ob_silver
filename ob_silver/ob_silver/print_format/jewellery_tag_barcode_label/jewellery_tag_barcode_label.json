@@ -1,0 +1,22 @@
+{
+ "align_labels_right": 0,
+ "creation": "2026-11-24 10:00:00",
+ "custom_format": 1,
+ "disabled": 0,
+ "doc_type": "Jewellery Tag",
+ "docstatus": 0,
+ "doctype": "Print Format",
+ "html": "<style>\n\t@page {\n\t\tsize: 65mm 15mm;\n\t\tmargin: 0;\n\t}\n\tbody {\n\t\tmargin: 0;\n\t\tpadding: 0;\n\t\tfont-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;\n\t\tbackground: #fff;\n\t}\n\t.tag-container {\n\t\twidth: 65mm;\n\t\theight: 15mm;\n\t\tdisplay: flex;\n\t\tflex-direction: row;\n\t\talign-items: center;\n\t\tjustify-content: space-between;\n\t\tpadding: 0.8mm 1.2mm;\n\t\tbox-sizing: border-box;\n\t\toverflow: hidden;\n\t\tbackground: #fff;\n\t}\n\t.tag-left {\n\t\twidth: 25mm;\n\t\theight: 13.4mm;\n\t\ttext-align: center;\n\t\tdisplay: flex;\n\t\tflex-direction: column;\n\t\talign-items: center;\n\t\tjustify-content: space-between;\n\t}\n\t.tag-separator {\n\t\twidth: 1px;\n\t\theight: 13mm;\n\t\tborder-right: 0.5px dashed #bbb;\n\t\tmargin: 0 1mm;\n\t}\n\t.tag-right {\n\t\tflex: 1;\n\t\tpadding-left: 1mm;\n\t\ttext-align: left;\n\t\tdisplay: flex;\n\t\tflex-direction: column;\n\t\tjustify-content: center;\n\t}\n\t.tag-company {\n\t\tfont-size: 5pt;\n\t\tfont-weight: 800;\n\t\tletter-spacing: 0.3px;\n\t\ttext-transform: uppercase;\n\t\tcolor: #111;\n\t\tline-height: 1;\n\t}\n\t.tag-qr-img {\n\t\twidth: 8.5mm;\n\t\theight: 8.5mm;\n\t\tdisplay: block;\n\t\timage-rendering: pixelated;\n\t}\n\t.tag-id-text {\n\t\tfont-family: monospace;\n\t\tfont-weight: 700;\n\t\tfont-size: 4.5pt;\n\t\tletter-spacing: -0.2px;\n\t\tcolor: #222;\n\t\tline-height: 1;\n\t\twhite-space: nowrap;\n\t}\n\t.tag-title {\n\t\tfont-weight: 800;\n\t\tfont-size: 6.5pt;\n\t\ttext-transform: uppercase;\n\t\twhite-space: nowrap;\n\t\toverflow: hidden;\n\t\ttext-overflow: ellipsis;\n\t\tline-height: 1.1;\n\t\tcolor: #000;\n\t}\n\t.tag-detail {\n\t\tfont-size: 5.5pt;\n\t\tcolor: #222;\n\t\tline-height: 1.2;\n\t\tmargin-top: 0.3mm;\n\t}\n\t.tag-huid {\n\t\tfont-size: 5.5pt;\n\t\tfont-weight: 800;\n\t\tcolor: #000;\n\t\tline-height: 1.2;\n\t\tmargin-top: 0.3mm;\n\t}\n</style>\n\n<div class=\"tag-container\">\n\t<div class=\"tag-left\">\n\t\t<div class=\"tag-company\">{{ doc.company or \"OB JEWELS\" }}</div>\n\t\t<img class=\"tag-qr-img\" src=\"{{ doc.get_qr_code(scale=2) }}\" alt=\"QR Code\" />\n\t\t<div class=\"tag-id-text\">{{ doc.name }}</div>\n\t</div>\n\t<div class=\"tag-separator\"></div>\n\t<div class=\"tag-right\">\n\t\t<div class=\"tag-title\">{{ doc.item_name or doc.item_code }}</div>\n\t\t<div class=\"tag-detail\">\n\t\t\t<b>Gr:</b> {{ \"%.3f\"|format(doc.gross_weight or 0) }}g | <b>Nt:</b> {{ \"%.3f\"|format(doc.net_metal_weight or 0) }}g\n\t\t</div>\n\t\t<div class=\"tag-detail\">\n\t\t\t<b>Pur:</b> {{ \"%.1f\"|format(doc.touch or 91.6) }}% ({{ doc.metal_type or \"Gold\" }})\n\t\t</div>\n\t\t<div class=\"tag-huid\">\n\t\t\tHUID: {{ doc.huid or \"VERIFIED\" }}\n\t\t</div>\n\t</div>\n</div>",
+ "idx": 1,
+ "line_breaks": 0,
+ "modified": "2026-11-24 15:58:00",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Jewellery Tag Barcode Label",
+ "owner": "Administrator",
+ "print_format_builder": 0,
+ "print_format_type": "Jinja",
+ "raw_printing": 0,
+ "show_section_headings": 0,
+ "standard": "Yes"
+}

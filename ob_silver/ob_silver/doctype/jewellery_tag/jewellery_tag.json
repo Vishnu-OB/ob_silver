@@ -1,0 +1,274 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-23 21:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "tag_id",
+   "label": "Tag ID / Barcode",
+   "fieldtype": "Data",
+   "unique": 1,
+   "reqd": 0,
+   "description": "Leave blank to auto-generate (e.g. TAG-GLD-2026-00001) or scan pre-printed barcode",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "item_code",
+   "label": "Item Code",
+   "fieldtype": "Link",
+   "options": "Item",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "item_name",
+   "label": "Item Name",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "metal_type",
+   "label": "Metal Type",
+   "fieldtype": "Link",
+   "options": "Metal Type",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "touch",
+   "label": "Touch / Purity",
+   "fieldtype": "Float",
+   "precision": "2",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_break1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gross_weight",
+   "label": "Gross Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "stone_weight",
+   "label": "Stone Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "default": "0.0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "other_deductions",
+   "label": "Other Deductions (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "default": "0.0"
+  },
+  {
+   "fieldname": "net_metal_weight",
+   "label": "Net Metal Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "fine_weight",
+   "label": "Fine Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sec_workmanship",
+   "label": "Making & Hallmarking",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "making_charge_type",
+   "label": "Making Charge Mode",
+   "fieldtype": "Select",
+   "options": "Fixed\nPer Gram\nPercentage\nPiece Rate\nAll-in",
+   "default": "Per Gram"
+  },
+  {
+   "fieldname": "making_rate",
+   "label": "Making Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "making_value",
+   "label": "Making Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "wastage_pct",
+   "label": "Wastage / VA (%)",
+   "fieldtype": "Percent",
+   "default": "0"
+  },
+  {
+   "fieldname": "wastage_weight",
+   "label": "Wastage Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1
+  },
+  {
+   "fieldname": "hallmark_status",
+   "label": "Hallmark Status",
+   "fieldtype": "Select",
+   "options": "Not Hallmarked\nSent for Hallmarking\nHallmarked",
+   "default": "Not Hallmarked",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "huid",
+   "label": "HUID (Hallmark Unique ID)",
+   "fieldtype": "Data",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_break2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "warehouse",
+   "label": "Current Warehouse",
+   "fieldtype": "Link",
+   "options": "Warehouse",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "tag_status",
+   "label": "Tag Status",
+   "fieldtype": "Select",
+   "options": "Draft\nQC Hold\nAvailable\nReserved\nAt Karigar\nSold\nReturned\nRepair\nScrap",
+   "default": "Draft",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "qc_status",
+   "label": "QC Status",
+   "fieldtype": "Select",
+   "options": "Pending\nPassed\nRejected",
+   "default": "Pending",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "source_doctype",
+   "label": "Source DocType",
+   "fieldtype": "Select",
+   "options": "\nPurchase Receipt\nWork Order\nOld Metal Intake\nOpening Stock\nKarigar Job"
+  },
+  {
+   "fieldname": "source_docname",
+   "label": "Source Document",
+   "fieldtype": "Dynamic Link",
+   "options": "source_doctype"
+  },
+  {
+   "fieldname": "sec_weight_table",
+   "label": "Weight Breakdown",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "weight_details",
+   "label": "Weight Detail Rows",
+   "fieldtype": "Table",
+   "options": "Jewellery Weight Detail"
+  }
+ ],
+ "istable": 0,
+ "is_submittable": 0,
+ "links": [],
+ "modified": "2026-11-23 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Jewellery Tag",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Purchase User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Stock User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 0,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "autoname": "autoname"
+}

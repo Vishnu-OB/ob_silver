@@ -1,0 +1,189 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-23 21:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "RET-SET-.YYYY.-.#####",
+   "reqd": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "pos_invoice",
+   "label": "POS Invoice",
+   "fieldtype": "Link",
+   "options": "POS Invoice",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "customer",
+   "label": "Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "invoice_total",
+   "label": "Invoice Total (\u20b9)",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_break1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cash_amount",
+   "label": "Cash Amount (\u20b9)",
+   "fieldtype": "Currency",
+   "default": "0.0"
+  },
+  {
+   "fieldname": "card_amount",
+   "label": "Card Amount (\u20b9)",
+   "fieldtype": "Currency",
+   "default": "0.0"
+  },
+  {
+   "fieldname": "upi_amount",
+   "label": "UPI Amount (\u20b9)",
+   "fieldtype": "Currency",
+   "default": "0.0"
+  },
+  {
+   "fieldname": "bank_amount",
+   "label": "Bank Transfer (\u20b9)",
+   "fieldtype": "Currency",
+   "default": "0.0"
+  },
+  {
+   "fieldname": "metal_exchange_amount",
+   "label": "Metal Exchange Credit (\u20b9)",
+   "fieldtype": "Currency",
+   "default": "0.0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sec_totals",
+   "label": "Settlement Totals",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_settled",
+   "label": "Total Settled (\u20b9)",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "balance_due",
+   "label": "Balance Due (\u20b9)",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "refund_amount",
+   "label": "Refund Amount (\u20b9)",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec_lines",
+   "label": "Tender Breakdown Lines",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "settlement_summary",
+   "label": "Settlement Summary",
+   "fieldtype": "Table",
+   "options": "Retail Settlement Summary"
+  }
+ ],
+ "istable": 0,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-11-27 17:06:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Retail Settlement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Purchase User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Stock User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 0,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field"
+}

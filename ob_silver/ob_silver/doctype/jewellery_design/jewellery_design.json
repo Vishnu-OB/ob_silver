@@ -1,0 +1,189 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-11-26 16:27:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "design_code",
+   "label": "Design Code",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "design_name",
+   "label": "Design Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "metal_type",
+   "label": "Metal Type",
+   "fieldtype": "Link",
+   "options": "Metal Type",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "default_touch",
+   "label": "Default Touch (%)",
+   "fieldtype": "Float",
+   "precision": "2",
+   "default": "91.6",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_break1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "item_group",
+   "label": "Item Group",
+   "fieldtype": "Link",
+   "options": "Item Group"
+  },
+  {
+   "fieldname": "target_gross_weight",
+   "label": "Target Gross Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3"
+  },
+  {
+   "fieldname": "target_net_weight",
+   "label": "Target Net Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1
+  },
+  {
+   "fieldname": "stone_weight",
+   "label": "Stone Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "default": "0.0"
+  },
+  {
+   "fieldname": "sec_design",
+   "label": "Design Reference",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "design_image",
+   "label": "Design Image",
+   "fieldtype": "Attach Image"
+  },
+  {
+   "fieldname": "cad_or_sketch",
+   "label": "CAD / Sketch File",
+   "fieldtype": "Attach"
+  },
+  {
+   "fieldname": "col_break2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "karigar_instructions",
+   "label": "Karigar Instructions",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "stone_type",
+   "label": "Stone Type / Quality",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "sec_pricing",
+   "label": "Default Pricing",
+   "fieldtype": "Section Break",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "making_mode",
+   "label": "Making Mode",
+   "fieldtype": "Select",
+   "options": "Fixed\nPer Gram\nPercentage\nPiece Rate\nAll-in",
+   "default": "Per Gram"
+  },
+  {
+   "fieldname": "default_making_rate",
+   "label": "Default Making Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "loss_tolerance_pct",
+   "label": "Default Loss Tolerance (%)",
+   "fieldtype": "Percent",
+   "default": "1.0"
+  },
+  {
+   "fieldname": "is_active",
+   "label": "Is Active",
+   "fieldtype": "Check",
+   "default": "1",
+   "in_list_view": 1
+  }
+ ],
+ "image_field": "design_image",
+ "istable": 0,
+ "is_submittable": 0,
+ "links": [],
+ "modified": "2026-11-26 16:27:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Jewellery Design",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 1,
+   "print": 0,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 0,
+   "write": 0
+  }
+ ],
+ "quick_entry": 0,
+ "search_fields": "design_name,metal_type",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "title_field": "design_name",
+ "track_changes": 1,
+ "autoname": "field:design_code",
+ "naming_rule": "By fieldname"
+}

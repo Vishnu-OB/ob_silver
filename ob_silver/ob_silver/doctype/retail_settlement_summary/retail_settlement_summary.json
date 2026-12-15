@@ -1,0 +1,66 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-23 21:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "tender_type",
+   "label": "Tender Type",
+   "fieldtype": "Select",
+   "options": "Cash\nCard\nUPI\nBank Transfer\nMetal Exchange\nCustomer Advance\nCredit Note",
+   "default": "Cash",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "reference_no",
+   "label": "Reference / TXN ID",
+   "fieldtype": "Data",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "amount",
+   "label": "Amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "linked_old_metal_intake",
+   "label": "Linked Old Metal Intake",
+   "fieldtype": "Link",
+   "options": "Old Metal Intake",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "fine_metal_grams",
+   "label": "Fine Metal (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "metal_value",
+   "label": "Metal Credit Value",
+   "fieldtype": "Currency",
+   "in_list_view": 1
+  }
+ ],
+ "istable": 1,
+ "is_submittable": 0,
+ "links": [],
+ "modified": "2026-11-23 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Retail Settlement Summary",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 0,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

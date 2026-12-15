@@ -1,0 +1,229 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-23 21:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "OMI-.YYYY.-.#####",
+   "reqd": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "intake_date",
+   "label": "Intake Date & Time",
+   "fieldtype": "Datetime",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "customer",
+   "label": "Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "metal_type",
+   "label": "Metal Type",
+   "fieldtype": "Link",
+   "options": "Metal Type",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "intake_type",
+   "label": "Intake Type",
+   "fieldtype": "Select",
+   "options": "Retail Exchange\nCash Purchase\nKarigar Metal In",
+   "default": "Retail Exchange",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_break1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gross_weight",
+   "label": "Gross Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "deductions_weight",
+   "label": "Deductions Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "default": "0.0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "net_weight",
+   "label": "Net Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "tested_touch",
+   "label": "Tested Touch (%)",
+   "fieldtype": "Float",
+   "precision": "2",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "approved_touch",
+   "label": "Approved Touch (%)",
+   "fieldtype": "Float",
+   "precision": "2",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "fine_weight",
+   "label": "Fine Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "metal_rate",
+   "label": "Metal Rate (\u20b9/g)",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "valuation_amount",
+   "label": "Valuation Amount (\u20b9)",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Intake\nWeighed\nTested\nQC Approved\nValued\nSettlement Approved\nPosted\nCancelled",
+   "default": "Intake",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sec_weight_details",
+   "label": "Itemized Breakdown",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "weight_details",
+   "label": "Weight Details",
+   "fieldtype": "Table",
+   "options": "Jewellery Weight Detail"
+  },
+  {
+   "fieldname": "sec_links",
+   "label": "Links",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "linked_pos_invoice",
+   "label": "Linked POS Invoice",
+   "fieldtype": "Link",
+   "options": "POS Invoice"
+  },
+  {
+   "fieldname": "remarks",
+   "label": "Notes / Inspection Remarks",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "istable": 0,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-11-27 17:06:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Old Metal Intake",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Purchase User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Stock User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 0,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field"
+}

@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-23 21:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "item_code",
+   "label": "Item Code",
+   "fieldtype": "Link",
+   "options": "Item",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "item_name",
+   "label": "Item Name",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "issued_qty",
+   "label": "Issued Qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "default": "0"
+  },
+  {
+   "fieldname": "issued_weight",
+   "label": "Issued Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "in_list_view": 1,
+   "default": "0.0"
+  },
+  {
+   "fieldname": "returned_qty",
+   "label": "Returned Qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "default": "0"
+  },
+  {
+   "fieldname": "returned_weight",
+   "label": "Returned Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "in_list_view": 1,
+   "default": "0.0"
+  },
+  {
+   "fieldname": "rate",
+   "label": "Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "amount",
+   "label": "Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  }
+ ],
+ "istable": 1,
+ "is_submittable": 0,
+ "links": [],
+ "modified": "2026-11-23 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Karigar Material Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 0,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

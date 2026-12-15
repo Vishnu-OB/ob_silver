@@ -1,0 +1,557 @@
+{
+ "content": "[{\"id\": \"jHdrTop\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>OB Silver</b></span>\", \"col\": 12}}, {\"id\": \"jSc_0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Jewellery Tag\", \"col\": 3}}, {\"id\": \"jSc_1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New POS Invoice\", \"col\": 3}}, {\"id\": \"jSc_2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"QC Hold Tags\", \"col\": 3}}, {\"id\": \"jSc_3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Karigar Jobs\", \"col\": 3}}, {\"id\": \"jHdrOverview\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Overview</b></span>\", \"col\": 12}}, {\"id\": \"jNc_0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Available Jewellery Tags\", \"col\": 3}}, {\"id\": \"jNc_1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Tags in QC Hold\", \"col\": 3}}, {\"id\": \"jNc_2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Karigar Jobs\", \"col\": 3}}, {\"id\": \"jNc_3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Old Metal Intakes\", \"col\": 3}}, {\"id\": \"jNc_4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"POS Invoices Today\", \"col\": 3}}, {\"id\": \"jNc_5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Submitted Sales Invoices\", \"col\": 3}}, {\"id\": \"jNc_6\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Metal Settlements\", \"col\": 3}}, {\"id\": \"jNc_7\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Metal Ledger Entries\", \"col\": 3}}, {\"id\": \"jHdrMasters\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Masters & Reports</b></span>\", \"col\": 12}}, {\"id\": \"jCard_0\", \"type\": \"card\", \"data\": {\"card_name\": \"1. Daily Rates & Masters\", \"col\": 4}}, {\"id\": \"jCard_1\", \"type\": \"card\", \"data\": {\"card_name\": \"2. Inward & Bullion Sourcing\", \"col\": 4}}, {\"id\": \"jCard_2\", \"type\": \"card\", \"data\": {\"card_name\": \"3. Karigar & Manufacturing\", \"col\": 4}}, {\"id\": \"jCard_3\", \"type\": \"card\", \"data\": {\"card_name\": \"4. QC, Hallmarking & Tagging\", \"col\": 4}}, {\"id\": \"jCard_4\", \"type\": \"card\", \"data\": {\"card_name\": \"5. Showroom & Wholesale Sales\", \"col\": 4}}, {\"id\": \"jCard_5\", \"type\": \"card\", \"data\": {\"card_name\": \"6. Metal Settlements & Ledger\", \"col\": 4}}, {\"id\": \"jCard_6\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "creation": "2026-11-23 21:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "gem",
+ "idx": 0,
+ "indicator_color": "gold",
+ "is_hidden": 0,
+ "label": "Ob Silver",
+ "type": "Workspace",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "1. Daily Rates & Masters",
+   "link_count": 6,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Metal Rate",
+   "link_count": 0,
+   "link_to": "Metal Rate",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Metal Type",
+   "link_count": 0,
+   "link_to": "Metal Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Jewellery Items",
+   "link_count": 0,
+   "link_to": "Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Item Price",
+   "link_count": 0,
+   "link_to": "Item Price",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Warehouses",
+   "link_count": 0,
+   "link_to": "Warehouse",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "POS Profile",
+   "link_count": 0,
+   "link_to": "POS Profile",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "2. Inward & Bullion Sourcing",
+   "link_count": 9,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Supplier",
+   "link_count": 0,
+   "link_to": "Supplier",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Material Request",
+   "link_count": 0,
+   "link_to": "Material Request",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Request for Quotation",
+   "link_count": 0,
+   "link_to": "Request for Quotation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Supplier Quotation",
+   "link_count": 0,
+   "link_to": "Supplier Quotation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Order",
+   "link_count": 0,
+   "link_to": "Purchase Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Receipt",
+   "link_count": 0,
+   "link_to": "Purchase Receipt",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Old Metal Intake",
+   "link_count": 0,
+   "link_to": "Old Metal Intake",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Invoice",
+   "link_count": 0,
+   "link_to": "Purchase Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payment Entry",
+   "link_count": 0,
+   "link_to": "Payment Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "3. Karigar & Manufacturing",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Jewellery Design",
+   "link_count": 0,
+   "link_to": "Jewellery Design",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Karigar Job",
+   "link_count": 0,
+   "link_to": "Karigar Job",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Work Order",
+   "link_count": 0,
+   "link_to": "Work Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bill of Materials (BOM)",
+   "link_count": 0,
+   "link_to": "BOM",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "4. QC, Hallmarking & Tagging",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Quality Inspection",
+   "link_count": 0,
+   "link_to": "Quality Inspection",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Quality Inspection Template",
+   "link_count": 0,
+   "link_to": "Quality Inspection Template",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Jewellery Tag",
+   "link_count": 0,
+   "link_to": "Jewellery Tag",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Stock Entry",
+   "link_count": 0,
+   "link_to": "Stock Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Stock Reconciliation",
+   "link_count": 0,
+   "link_to": "Stock Reconciliation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "5. Showroom & Wholesale Sales",
+   "link_count": 8,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Customer",
+   "link_count": 0,
+   "link_to": "Customer",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Quotation",
+   "link_count": 0,
+   "link_to": "Quotation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Order",
+   "link_count": 0,
+   "link_to": "Sales Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Delivery Note",
+   "link_count": 0,
+   "link_to": "Delivery Note",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "POS Invoice",
+   "link_count": 0,
+   "link_to": "POS Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Retail Settlement",
+   "link_count": 0,
+   "link_to": "Retail Settlement",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Invoice",
+   "link_count": 0,
+   "link_to": "Sales Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "POS Closing Entry",
+   "link_count": 0,
+   "link_to": "POS Closing Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "6. Metal Settlements & Ledger",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Metal Rate Fixing",
+   "link_count": 0,
+   "link_to": "Metal Rate Fixing",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Metal Settlement",
+   "link_count": 0,
+   "link_to": "Metal Settlement",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Metal Ledger Entry",
+   "link_count": 0,
+   "link_to": "Metal Ledger Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Jewellery Tag Stock",
+   "link_count": 0,
+   "link_to": "Jewellery Tag Stock",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Metal Ledger Balance",
+   "link_count": 0,
+   "link_to": "Metal Ledger Balance",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Karigar Job Summary",
+   "link_count": 0,
+   "link_to": "Karigar Job Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Old Metal Intake Summary",
+   "link_count": 0,
+   "link_to": "Old Metal Intake Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "number_cards": [
+  {
+   "label": "Available Jewellery Tags",
+   "number_card_name": "Available Jewellery Tags"
+  },
+  {
+   "label": "Tags in QC Hold",
+   "number_card_name": "Tags in QC Hold"
+  },
+  {
+   "label": "Active Karigar Jobs",
+   "number_card_name": "Active Karigar Jobs"
+  },
+  {
+   "label": "Old Metal Intakes",
+   "number_card_name": "Old Metal Intakes"
+  },
+  {
+   "label": "POS Invoices Today",
+   "number_card_name": "POS Invoices Today"
+  },
+  {
+   "label": "Submitted Sales Invoices",
+   "number_card_name": "Submitted Sales Invoices"
+  },
+  {
+   "label": "Metal Settlements",
+   "number_card_name": "Metal Settlements"
+  },
+  {
+   "label": "Metal Ledger Entries",
+   "number_card_name": "Metal Ledger Entries"
+  }
+ ],
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Jewellery Tag",
+   "link_to": "Jewellery Tag",
+   "parent": "Ob Silver",
+   "parentfield": "shortcuts",
+   "parenttype": "Workspace",
+   "stats_filter": "[[\"Jewellery Tag\",\"tag_status\",\"=\",\"Available\"]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "New POS Invoice",
+   "link_to": "POS Invoice",
+   "parent": "Ob Silver",
+   "parentfield": "shortcuts",
+   "parenttype": "Workspace",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "QC Hold Tags",
+   "link_to": "Jewellery Tag",
+   "parent": "Ob Silver",
+   "parentfield": "shortcuts",
+   "parenttype": "Workspace",
+   "stats_filter": "[[\"Jewellery Tag\",\"tag_status\",\"=\",\"QC Hold\"]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Karigar Jobs",
+   "link_to": "Karigar Job",
+   "parent": "Ob Silver",
+   "parentfield": "shortcuts",
+   "parenttype": "Workspace",
+   "stats_filter": "[[\"Karigar Job\",\"status\",\"not in\",[\"Closed\",\"Cancelled\"]]]",
+   "type": "DocType"
+  }
+ ],
+ "modified": "2026-11-23 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Ob Silver",
+ "owner": "Administrator",
+ "title": "Ob Silver",
+ "public": 1
+}

@@ -1,0 +1,370 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-11-23 21:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "editable_grid": 0,
+ "engine": "InnoDB",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "KJ-.YYYY.-.#####",
+   "reqd": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "job_type",
+   "label": "Job Type",
+   "fieldtype": "Select",
+   "options": "New Making\nRepair\nRework\nStone Setting\nPolishing",
+   "default": "New Making",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "karigar",
+   "label": "Artisan / Karigar",
+   "fieldtype": "Link",
+   "options": "Supplier",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "metal_type",
+   "label": "Metal Type",
+   "fieldtype": "Link",
+   "options": "Metal Type",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_break1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "jewellery_design",
+   "label": "Jewellery Design",
+   "fieldtype": "Link",
+   "options": "Jewellery Design",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "item_code",
+   "label": "Finished Item",
+   "fieldtype": "Link",
+   "options": "Item",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "work_order",
+   "label": "Work Order",
+   "fieldtype": "Link",
+   "options": "Work Order"
+  },
+  {
+   "fieldname": "design_image",
+   "label": "Design Preview",
+   "fieldtype": "Image",
+   "options": "jewellery_design_image_url",
+   "read_only": 1
+  },
+  {
+   "fieldname": "jewellery_design_image_url",
+   "label": "Design Image URL",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "hidden": 1,
+   "fetch_from": "jewellery_design.design_image"
+  },
+  {
+   "fieldname": "karigar_instructions",
+   "label": "Karigar Instructions",
+   "fieldtype": "Small Text",
+   "read_only": 1,
+   "fetch_from": "jewellery_design.karigar_instructions"
+  },
+  {
+   "fieldname": "sec_issue",
+   "label": "Metal Issue",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "issued_gross_weight",
+   "label": "Issued Gross Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "issued_touch",
+   "label": "Issued Touch (%)",
+   "fieldtype": "Float",
+   "precision": "2",
+   "default": "91.6",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "issued_fine_weight",
+   "label": "Issued Fine Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "issue_warehouse",
+   "label": "Issue From Warehouse",
+   "fieldtype": "Link",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "issue_stock_entry",
+   "label": "Issue Stock Entry",
+   "fieldtype": "Link",
+   "options": "Stock Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "issued_on",
+   "label": "Issued On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec_returns",
+   "label": "Finished Piece & Scrap Return",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "returned_piece_weight",
+   "label": "Returned Piece Gross Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "default": "0.0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "returned_touch",
+   "label": "Returned Piece Touch (%)",
+   "fieldtype": "Float",
+   "precision": "2",
+   "default": "91.6"
+  },
+  {
+   "fieldname": "returned_piece_fine_weight",
+   "label": "Returned Fine Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "scrap_dust_weight",
+   "label": "Scrap / Dust Returned (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "default": "0.0"
+  },
+  {
+   "fieldname": "scrap_touch",
+   "label": "Scrap Touch (%)",
+   "fieldtype": "Float",
+   "precision": "2",
+   "default": "91.6"
+  },
+  {
+   "fieldname": "scrap_fine_weight",
+   "label": "Scrap Fine Weight (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1
+  },
+  {
+   "fieldname": "receive_warehouse",
+   "label": "Receive to Warehouse (QC Hold)",
+   "fieldtype": "Link",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "receive_stock_entry",
+   "label": "Receive Stock Entry",
+   "fieldtype": "Link",
+   "options": "Stock Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "received_on",
+   "label": "Received On",
+   "fieldtype": "Datetime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec_reconciliation",
+   "label": "Metal Reconciliation & Variance",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_fine_returned",
+   "label": "Total Fine Returned (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "fine_variance",
+   "label": "Fine Variance / Metal Loss (g)",
+   "fieldtype": "Float",
+   "precision": "3",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "loss_tolerance_pct",
+   "label": "Allowed Loss Tolerance %",
+   "fieldtype": "Percent",
+   "default": "1.0"
+  },
+  {
+   "fieldname": "loss_reason",
+   "label": "Loss Reason / Justification",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "supervisor_approval",
+   "label": "Supervisor Approval for Excess Loss",
+   "fieldtype": "Check",
+   "default": "0"
+  },
+  {
+   "fieldname": "col_break3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "labour_charge",
+   "label": "Labour / Making Charge (\u20b9)",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "labour_purchase_invoice",
+   "label": "Labour Purchase Invoice",
+   "fieldtype": "Link",
+   "options": "Purchase Invoice",
+   "read_only": 1
+  },
+  {
+   "fieldname": "jewellery_tag",
+   "label": "Jewellery Tag Created",
+   "fieldtype": "Link",
+   "options": "Jewellery Tag",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nIssued\nWIP\nReceived\nVariance Approved\nClosed\nCancelled",
+   "default": "Draft",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "sec_materials",
+   "label": "Non-Metal Material Details (Stones/Findings)",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "materials",
+   "label": "Materials Issued & Returned",
+   "fieldtype": "Table",
+   "options": "Karigar Material Detail"
+  }
+ ],
+ "istable": 0,
+ "is_submittable": 0,
+ "links": [],
+ "modified": "2026-11-26 16:27:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Karigar Job",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Purchase User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Stock User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Manufacturing User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 0,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field"
+}

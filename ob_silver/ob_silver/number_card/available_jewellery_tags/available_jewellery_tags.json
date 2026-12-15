@@ -1,0 +1,22 @@
+{
+ "creation": "2026-11-25 10:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Jewellery Tag",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Jewellery Tag\",\"tag_status\",\"=\",\"Available\",false]]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Available Jewellery Tags",
+ "modified": "2026-11-25 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Silver",
+ "name": "Available Jewellery Tags",
+ "owner": "Administrator",
+ "show_full_number": 0,
+ "show_percentage_stats": 1,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}

@@ -1,0 +1,71 @@
+{
+ "app": "ob_silver",
+ "creation": "2026-11-26 12:45:00.000000",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "coins",
+   "link_to": "Rates and Masters",
+   "link_type": "Sidebar",
+   "title": "Rates & Masters"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "shopping-cart-soft",
+   "link_to": "Bullion Inward",
+   "link_type": "Sidebar",
+   "title": "Bullion & Inward"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "factory-soft",
+   "link_to": "Karigar Manufacturing",
+   "link_type": "Sidebar",
+   "title": "Karigar & Making"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "quality-seal-soft",
+   "link_to": "QC and Tagging",
+   "link_type": "Sidebar",
+   "title": "QC & Tagging"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "storefront-soft",
+   "link_to": "Showroom Sales",
+   "link_type": "Sidebar",
+   "title": "Showroom & Wholesale"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "scale",
+   "link_to": "Metal Ledger",
+   "link_type": "Sidebar",
+   "title": "Metal & Ledger"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "chart-column",
+   "link_to": "Jewellery Reports",
+   "link_type": "Sidebar",
+   "title": "Reports"
+  }
+ ],
+ "modified": "2026-11-28 11:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "ob_silver",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

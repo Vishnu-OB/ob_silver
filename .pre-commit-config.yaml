@@ -8,7 +8,7 @@ repos:
     rev: v6.0.0
     hooks:
       - id: trailing-whitespace
-        files: "ob_jewellery.*"
+        files: "ob_silver.*"
         exclude: ".*json$|.*txt$|.*csv|.*md|.*svg"
       - id: check-merge-conflict
       - id: check-ast
@@ -38,11 +38,11 @@ repos:
         # Ignore any files that might contain jinja / bundles
         exclude: |
             (?x)^(
-                ob_jewellery/public/dist/.*|
+                ob_silver/public/dist/.*|
                 .*node_modules.*|
                 .*boilerplate.*|
-                ob_jewellery/templates/includes/.*|
-                ob_jewellery/public/js/lib/.*
+                ob_silver/templates/includes/.*|
+                ob_silver/public/js/lib/.*
             )$
 
 
@@ -55,12 +55,12 @@ repos:
         # Ignore any files that might contain jinja / bundles
         exclude: |
             (?x)^(
-                ob_jewellery/public/dist/.*|
+                ob_silver/public/dist/.*|
                 cypress/.*|
                 .*node_modules.*|
                 .*boilerplate.*|
-                ob_jewellery/templates/includes/.*|
-                ob_jewellery/public/js/lib/.*
+                ob_silver/templates/includes/.*|
+                ob_silver/public/js/lib/.*
             )$
 
 ci:
